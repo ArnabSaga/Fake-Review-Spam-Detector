@@ -1,0 +1,10 @@
+word_count
+char_count
+exclam
+question
+url_count
+caps_ratio
+extreme_rating
+repetition_flag
+hype_punct_flag
+reviewer_review_count
